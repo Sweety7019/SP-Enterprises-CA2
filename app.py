@@ -18,7 +18,7 @@ nav = st.navigation({
         st.Page("5_Payment_Management.py", title="Payment Management", icon="💳"),
         st.Page("6_Transportation.py", title="Transportation", icon="🚚"),
     ],
-    "Analytics": [st.Page("pages/7_Reports_Analytics.py", title="Reports & Analytics", icon="📈")],
+    "Analytics": [st.Page("7_Reports_Analytics.py", title="Reports & Analytics", icon="📈")],
 })
 with st.sidebar:
     st.caption("SP Enterprises · Coal Trading, Bihar & Jharkhand")
