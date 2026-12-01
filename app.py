@@ -11,12 +11,12 @@ st.set_page_config(page_title="SP Enterprises — Live Management System", page_
 nav = st.navigation({
     "Overview": [st.Page("dashboard.py", title="Management Dashboard", icon="📊", default=True)],
     "Operations": [
-        st.Page("pages/1_Sales_Management.py", title="Sales Management", icon="💰"),
-        st.Page("pages/2_Customer_Management.py", title="Customer Management", icon="👥"),
-        st.Page("pages/3_Supplier_Management.py", title="Supplier Management", icon="🏭"),
-        st.Page("pages/4_Coal_Inventory.py", title="Coal Inventory", icon="⛏️"),
-        st.Page("pages/5_Payment_Management.py", title="Payment Management", icon="💳"),
-        st.Page("pages/6_Transportation.py", title="Transportation", icon="🚚"),
+        st.Page("1_Sales_Management.py", title="Sales Management", icon="💰"),
+        st.Page("2_Customer_Management.py", title="Customer Management", icon="👥"),
+        st.Page("3_Supplier_Management.py", title="Supplier Management", icon="🏭"),
+        st.Page("4_Coal_Inventory.py", title="Coal Inventory", icon="⛏️"),
+        st.Page("5_Payment_Management.py", title="Payment Management", icon="💳"),
+        st.Page("6_Transportation.py", title="Transportation", icon="🚚"),
     ],
     "Analytics": [st.Page("pages/7_Reports_Analytics.py", title="Reports & Analytics", icon="📈")],
 })
